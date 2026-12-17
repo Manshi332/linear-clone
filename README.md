@@ -2,7 +2,7 @@
 
 A clean-room recreation of [Linear](https://linear.app)'s issue-tracking experience, built with **Next.js 15, React 19, TypeScript, Tailwind CSS 4 and Zustand**.
 
-### 🔗 Live demo: **https://YOUR-PROJECT.vercel.app**
+### 🔗 Live demo: **https://linear-clone-taupe.vercel.app**
 *(No sign-up needed. Open the link and start using it.)*
 
 > **Clone Hackathon build.** Made for the haX.baby Clone Hackathon as an educational project. It is **not affiliated with, endorsed by, or connected to Linear**. All code, icons and the app logo were written from scratch. No Linear assets, CSS or JavaScript were copied, scraped or hotlinked.
